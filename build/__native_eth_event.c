@@ -84,7 +84,7 @@ PyObject *CPyInit_eth_event(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_eth_event__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -205,7 +205,7 @@ CPyL7: ;
         CPy_AddTraceback("eth_event/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_eth_event___globals);
         goto CPyL13;
     }
-    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'eth_event.main' */
     cpy_r_r24 = CPyImport_ImportNative(cpy_r_r23, cpy_r_r14, cpy_r_r15, cpy_r_r16, cpy_r_r6, cpy_r_r7, cpy_r_r8, cpy_r_r21, cpy_r_r22, 0);
     CPy_DECREF(cpy_r_r21);
@@ -445,7 +445,7 @@ PyObject *CPyInit_eth_event___main(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_eth_event___main__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -726,7 +726,7 @@ PyObject *CPyPy_main___get_log_topic(PyObject *self, PyObject *const *args, size
     if (likely(PyDict_Check(obj_event_abi)))
         arg_event_abi = obj_event_abi;
     else {
-        CPy_TypeError("dict", obj_event_abi);
+        CPy_TypeError("dict", obj_event_abi); 
         goto fail;
     }
     PyObject *retval = CPyDef_main___get_log_topic(arg_event_abi);
@@ -1037,7 +1037,7 @@ PyObject *CPyPy_main___get_topic_map(PyObject *self, PyObject *const *args, size
     if (likely(PyList_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("list", obj_abi);
+        CPy_TypeError("list", obj_abi); 
         goto fail;
     }
     PyObject *retval = CPyDef_main___get_topic_map(arg_abi);
@@ -1532,7 +1532,7 @@ PyObject *CPyPy_main___decode_log(PyObject *self, PyObject *const *args, size_t 
     if (obj___checksum_func == NULL) {
         arg___checksum_func = NULL;
     } else {
-        arg___checksum_func = obj___checksum_func;
+        arg___checksum_func = obj___checksum_func; 
     }
     PyObject *retval = CPyDef_main___decode_log(arg_log, arg_topic_map, arg___checksum_func);
     return retval;
@@ -1928,7 +1928,7 @@ PyObject *CPyPy_main___decode_logs(PyObject *self, PyObject *const *args, size_t
     if (likely(PyList_Check(obj_logs)))
         arg_logs = obj_logs;
     else {
-        CPy_TypeError("list", obj_logs);
+        CPy_TypeError("list", obj_logs); 
         goto fail;
     }
     PyObject *arg_topic_map = obj_topic_map;
@@ -2058,7 +2058,7 @@ PyObject *CPyPy_main____append_additional_log_data(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_event)))
         arg_event = obj_event;
     else {
-        CPy_TypeError("dict", obj_event);
+        CPy_TypeError("dict", obj_event); 
         goto fail;
     }
     char retval = CPyDef_main____append_additional_log_data(arg_log, arg_event);
@@ -2856,7 +2856,7 @@ CPyL86: ;
         cpy_r_r122 = NULL;
     }
     if (cpy_r_r122 != NULL) goto __LL8;
-    CPy_TypeError("str or None", cpy_r_r121);
+    CPy_TypeError("str or None", cpy_r_r121); 
     cpy_r_r122 = NULL;
 __LL8: ;
     if (unlikely(cpy_r_r122 == NULL)) {
@@ -4032,7 +4032,7 @@ PyObject *CPyPy_main___decode_traceTransaction(PyObject *self, PyObject *const *
     if (likely(PyList_Check(obj_struct_logs)))
         arg_struct_logs = obj_struct_logs;
     else {
-        CPy_TypeError("list", obj_struct_logs);
+        CPy_TypeError("list", obj_struct_logs); 
         goto fail;
     }
     PyObject *arg_topic_map = obj_topic_map;
@@ -4056,7 +4056,7 @@ PyObject *CPyPy_main___decode_traceTransaction(PyObject *self, PyObject *const *
         arg_initial_address = NULL;
     }
     if (arg_initial_address != NULL) goto __LL15;
-    CPy_TypeError("object or None", obj_initial_address);
+    CPy_TypeError("object or None", obj_initial_address); 
     goto fail;
 __LL15: ;
     PyObject *retval = CPyDef_main___decode_traceTransaction(arg_struct_logs, arg_topic_map, arg_allow_undecoded, arg_initial_address);
@@ -4440,7 +4440,7 @@ PyObject *CPyPy_main____params(PyObject *self, PyObject *const *args, size_t nar
     if (likely(PyList_Check(obj_abi_params)))
         arg_abi_params = obj_abi_params;
     else {
-        CPy_TypeError("list", obj_abi_params);
+        CPy_TypeError("list", obj_abi_params); 
         goto fail;
     }
     PyObject *retval = CPyDef_main____params(arg_abi_params);
@@ -5789,14 +5789,14 @@ PyObject *CPyPy_main____decode(PyObject *self, PyObject *const *args, size_t nar
     if (likely(PyList_Check(obj_inputs)))
         arg_inputs = obj_inputs;
     else {
-        CPy_TypeError("list", obj_inputs);
+        CPy_TypeError("list", obj_inputs); 
         goto fail;
     }
     PyObject *arg_topics;
     if (likely(PyList_Check(obj_topics)))
         arg_topics = obj_topics;
     else {
-        CPy_TypeError("list", obj_topics);
+        CPy_TypeError("list", obj_topics); 
         goto fail;
     }
     PyObject *arg_data = obj_data;
@@ -8157,7 +8157,7 @@ int CPyGlobalsInit(void)
 {
     static int is_initialized = 0;
     if (is_initialized) return 0;
-
+    
     CPy_Init();
     CPyModule_eth_event = (CPyModuleCache)Py_None;
     CPyModule_builtins = (CPyModuleCache)Py_None;
@@ -8186,7 +8186,7 @@ CPyModuleLockAPI *CPyModuleLockAPI_eth_event = NULL;
 PyObject *CPyStatics[DIFFCHECK_PLACEHOLDER];
 const char * const CPyLit_Str[] = {
     "\004\bbuiltins\016eth_event.main\020eth_event__mypyc\b__file__",
-    "\004\026.cpython-313-darwin.so\bABIError\nEventError\016StructLogError",
+    "\004 .cpython-313-x86_64-linux-gnu.so\bABIError\nEventError\016StructLogError",
     "\004\fUnknownEvent\ndecode_log\vdecode_logs\027decode_traceTransaction",
     "\002\rget_log_topic\rget_topic_map",
     "\0030Must be a dictionary of the specific event\'s ABI\tTypeError\tanonymous",
@@ -8299,14 +8299,14 @@ static int exec_eth_event__mypyc(PyObject *module)
     int res;
     PyObject *capsule;
     PyObject *tmp;
-
+    
     if (CPyModuleLockAPI_eth_event == NULL) {
         CPyModuleLockAPI_eth_event = CPyModuleLockAPI_Alloc();
         if (CPyModuleLockAPI_eth_event == NULL) goto fail;
     }
     if (intern_strings() < 0) goto fail;
     if (CPyGlobalsInit() < 0) goto fail;
-
+    
     extern PyObject *CPyInit_eth_event(void);
     capsule = PyCapsule_New((void *)CPyInit_eth_event, "eth_event__mypyc.init_eth_event", NULL);
     if (!capsule) {
@@ -8317,7 +8317,7 @@ static int exec_eth_event__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_eth_event___main(void);
     capsule = PyCapsule_New((void *)CPyInit_eth_event___main, "eth_event__mypyc.init_eth_event___main", NULL);
     if (!capsule) {
@@ -8328,7 +8328,7 @@ static int exec_eth_event__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     return 0;
     fail:
     return -1;
