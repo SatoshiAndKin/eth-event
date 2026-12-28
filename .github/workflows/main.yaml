@@ -28,7 +28,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [windows-latest, macos-latest]
-        pyminor: [ "10", "11", "12", "13", "14", "14t" ]
+        pyminor: [ "10", "11", "12", "13", "14", "14t", "15" ]
         architecture: [x64, x86]
         exclude:
           # Exclude x86 (32-bit) builds for macos, which doesn't support 32-bit at all

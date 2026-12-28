@@ -61,7 +61,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        pyminor: [ "10", "11", "12", "13", "14", "14t" ]
+        pyminor: [ "10", "11", "12", "13", "14", "14t", "15" ]
         architecture: [x64]
 
     steps:
