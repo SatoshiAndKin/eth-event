@@ -2,7 +2,7 @@ black
 bumpversion
 flake8
 isort
-mypy
+mypy==2.5.0
 pip-tools
 pytest
 pytest-codspeed
